@@ -1,0 +1,28 @@
+---
+title: "Acolhimento e presença no dia do Enem"
+subtitle: "NAPED na estrada — Barbacena"
+description: "A equipe NAPED foi a Barbacena receber os candidatos do Enem e reforçar a presença da instituição na região."
+date: 2026-11-08
+categories: ["Novembro", "Divulgação Institucional", "Acolhimento"]
+image: /fotos/acolhimento-enem-barbacena-equipe.jpg
+image-alt: "Equipe NAPED com camisetas rosa de Medicina em frente à Clínica Acadêmica Afya, em Barbacena, no dia do Enem"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: ~
+horas: ~
+publico: "Candidatos do Enem"
+campus: ~
+---
+
+No dia da prova do **Enem**, a equipe do NAPED viajou até **Barbacena** para receber os candidatos. A ação fortaleceu a presença do Centro Universitário Afya São João del-Rei na região e aproximou da instituição quem pode vir a ser nosso aluno.
+
+::: {.destaque}
+NAPED na estrada: acolhimento aos candidatos do Enem em Barbacena, em 08/11/2026.
+:::
+
+## Evidências
+
+::: {layout-ncol=2}
+![**Equipe NAPED em Barbacena** Recepção dos candidatos em frente à Clínica Acadêmica Afya.](/fotos/acolhimento-enem-barbacena-equipe.jpg)
+
+![**Arte de divulgação** "Acolhimento e presença no dia do Enem", publicada pelo NAPED.](/fotos/acolhimento-enem-barbacena-card.jpg)
+:::

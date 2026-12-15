@@ -1,0 +1,18 @@
+---
+title: "Reunião de Alinhamento — OSCE | Eixo HAM I a V"
+subtitle: "Habilidades e Atitudes Médicas"
+description: "Encontro on-line com os professores do eixo HAM I a V para alinhar a organização e a aplicação do OSCE."
+date: 2026-11-05
+categories: ["Novembro", "Gestão e Planejamento"]
+image: /fotos/reuniao-alinhamento-osce-ham-convite.jpg
+image-alt: "Convite aos professores para a Reunião de Alinhamento do OSCE, Eixo HAM I a V, quinta-feira, 05/11, às 18h, on-line"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: ~
+horas: ~
+publico: "Docentes"
+campus: ~
+---
+
+Os professores do eixo **HAM I a V** se reuniram on-line, às 18h, para alinhar a organização e a aplicação do **OSCE** (Exame Clínico Objetivo Estruturado). O convite partiu da coordenação do eixo.
+
+![**Convite aos professores** Reunião on-line de alinhamento do OSCE, quinta-feira, 05/11, às 18h.](/fotos/reuniao-alinhamento-osce-ham-convite.jpg)
