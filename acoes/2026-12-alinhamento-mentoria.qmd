@@ -1,0 +1,25 @@
+---
+title: "Alinhamento do Projeto Mentoria"
+subtitle: "Acompanhamento de indicadores · Afya São João del-Rei"
+description: "Reunião de alinhamento da equipe para acompanhamento dos indicadores do Projeto Mentoria."
+date: 2026-12-14
+categories: ["Dezembro", "Mentoria"]
+image: /fotos/sdd-dezembro-alinhamento-mentoria-medicina.jpg
+image-alt: "Equipe reunida em sala de reunião acompanhando painéis de indicadores do Projeto Mentoria"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 7
+horas: 1
+publico: Coordenadores
+campus: ~
+cursos: ["Medicina"]
+---
+
+Reunião da equipe para alinhamento do Projeto Mentoria, com acompanhamento dos painéis de indicadores projetados em sala.
+
+## Evidências
+
+![**Reunião de alinhamento** Equipe reunida acompanhando os indicadores do Projeto Mentoria nas telas da sala.](/fotos/sdd-dezembro-alinhamento-mentoria-medicina.jpg)
+
+<!--
+  Faltam preencher: participantes e horas.
+-->

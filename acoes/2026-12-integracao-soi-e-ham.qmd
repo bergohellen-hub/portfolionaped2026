@@ -1,0 +1,31 @@
+---
+title: "Integração SOI e HAM"
+subtitle: "Diálogo entre eixos · Afya São João del-Rei"
+description: "Encontro de integração entre os eixos Sistemas Orgânicos Integrados (SOI) e Habilidades e Atitudes Médicas (HAM)."
+date: 2026-12-09
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-integracao-soi-ham-2.jpg
+image-alt: "Professores dos eixos SOI e HAM reunidos em sala de aula"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 8
+horas: 1
+publico: Docentes
+campus: ~
+cursos: ["Medicina"]
+---
+
+Encontro entre os professores dos eixos Sistemas Orgânicos Integrados (SOI) e Habilidades e Atitudes Médicas (HAM), para alinhar pontos de conexão entre os dois eixos na matriz curricular.
+
+## Evidências
+
+::: {layout-ncol=3}
+![**Alinhamento entre eixos** Professores do SOI e do HAM reunidos para o diálogo entre os eixos.](/fotos/sdd-dezembro-integracao-soi-ham-1.jpg)
+
+![**Discussão em sala** Apresentação e debate sobre os pontos de conexão entre os eixos.](/fotos/sdd-dezembro-integracao-soi-ham-2.jpg)
+
+![**Encontro HAM** Professores acompanhando a apresentação na sala de aula.](/fotos/sdd-dezembro-integracao-soi-ham-3.jpg)
+:::
+
+<!--
+  Faltam preencher: participantes e horas (lista de presença em conferência).
+-->

@@ -1,0 +1,43 @@
+---
+title: "Insonação na Prática de Anatomia"
+subtitle: "SonoSim · Afya São João del-Rei"
+description: "Capacitação sobre o uso da insonação (ultrassom) integrada ao estudo prático de anatomia."
+date: 2026-12-09
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-insonacao-pratica-anatomia-12.jpg
+image-alt: "Professores praticando insonação com apoio de modelos anatômicos"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 5
+horas: 1
+publico: Docentes
+campus: ~
+cursos: ["Medicina"]
+---
+
+Capacitação para o corpo docente sobre o uso da insonação (ultrassom) como ferramenta de apoio ao estudo da anatomia, combinando a plataforma SonoSim, modelos anatômicos físicos e prática entre os próprios professores.
+
+## Evidências
+
+::: {layout-ncol=3}
+![**Introdução à plataforma SonoSim** Características sonográficas apresentadas na lousa digital.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-1.jpg)
+
+![**Demonstração no simulador** Uso do boneco de simulação para a prática de insonação.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-10.jpg)
+
+![**Prática em dupla** Professores praticando a técnica de insonação.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-11.jpg)
+
+![**Prática em grupo** Professores acompanhando a aplicação da técnica.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-12.jpg)
+
+![**Apoio com modelos anatômicos** Uso de modelos físicos como referência durante a prática.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-13.jpg)
+
+![**Discussão de imagem** Análise de imagem de ultrassom na tela.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-2.jpg)
+
+![**Aula expositiva** Apresentação sobre insonação com apoio de imagem ecográfica.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-3.jpg)
+
+![**Sala de prática** Professores acompanhando a demonstração na tela.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-4.jpg)
+
+![**Encerramento da capacitação** Revisão do conteúdo apresentado.](/fotos/sdd-dezembro-insonacao-pratica-anatomia-5.jpg)
+:::
+
+<!--
+  Faltam preencher: participantes e horas (lista de presença em conferência).
+-->

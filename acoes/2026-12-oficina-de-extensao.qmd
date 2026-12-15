@@ -1,0 +1,61 @@
+---
+title: "Oficina de Extensão"
+subtitle: "Momento de Extensão · Afya São João del-Rei"
+description: "Oficina em grupos interdisciplinares, nas trilhas de Medicina e cursos SHE, para o planejamento de ações de extensão."
+date: 2026-12-10
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-oficina-extensao-she-4.jpg
+image-alt: "Professores reunidos em grupos interdisciplinares no auditório para o Momento de Extensão"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 45
+horas: 1.5
+publico: Docentes
+campus: ~
+cursos: ["Medicina", "Administração", "Biomedicina", "Direito", "Enfermagem", "Fisioterapia", "Medicina Veterinária", "Nutrição", "Odontologia", "Psicologia"]
+---
+
+Momento de Extensão: professores de Medicina e dos cursos SHE, reunidos em grupos interdisciplinares — cada grupo numerado e com uma liderança — para a periodização dos projetos de extensão do semestre.
+
+## Evidências
+
+### Cursos SHE
+
+::: {layout-ncol=3}
+![**Abertura do encontro** Professores reunidos no auditório para o Momento de Extensão.](/fotos/sdd-dezembro-oficina-extensao-she-1.jpg)
+
+![**Grupos interdisciplinares** Professores organizados em grupos de trabalho.](/fotos/sdd-dezembro-oficina-extensao-she-2.jpg)
+
+![**Orientação dos grupos** Apoio da equipe do NAPED durante a atividade.](/fotos/sdd-dezembro-oficina-extensao-she-3.jpg)
+
+![**Visão geral do auditório** Todos os grupos interdisciplinares reunidos simultaneamente.](/fotos/sdd-dezembro-oficina-extensao-she-4.jpg)
+
+![**Trabalho em grupo** Professores discutindo o planejamento das ações de extensão.](/fotos/sdd-dezembro-oficina-extensao-she-5.jpg)
+
+![**Discussão em grupo** Troca entre os professores de diferentes cursos.](/fotos/sdd-dezembro-oficina-extensao-she-6.jpg)
+
+![**Apresentação dos encaminhamentos** Fechamento da atividade em grupo.](/fotos/sdd-dezembro-oficina-extensao-she-7.jpg)
+
+![**Encerramento do encontro** Professores ao final da oficina.](/fotos/sdd-dezembro-oficina-extensao-she-8.jpg)
+:::
+
+### Medicina
+
+::: {layout-ncol=3}
+![**Trabalho em grupo** Professores de Medicina discutindo em grupo durante a oficina.](/fotos/sdd-dezembro-oficina-extensao-medicina-1.jpg)
+
+![**Orientação do grupo** Facilitador conduzindo a discussão em um dos grupos.](/fotos/sdd-dezembro-oficina-extensao-medicina-2.jpg)
+
+![**Grupo 3** Discussão em um dos grupos numerados, com apoio da coordenação.](/fotos/sdd-dezembro-oficina-extensao-medicina-3.jpg)
+
+![**"Periodização nos Projetos de Extensão"** Apresentação de abertura da oficina.](/fotos/sdd-dezembro-oficina-extensao-medicina-4.jpg)
+
+![**Planejamento por fases** Roteiro da "Fase 1: Fundamentação" do projeto de extensão.](/fotos/sdd-dezembro-oficina-extensao-medicina-5.jpg)
+:::
+
+<!--
+  participantes: 45 vem da lista de presença "Extensão: oficina de criação
+  de projetos extensionistas interprofissionais" (10/12/26, 1h30) — cobre
+  os cursos SHE. Não encontrei lista de presença própria para a sessão
+  paralela de Medicina (fotos oficina-extensao-medicina); se houver uma,
+  esse número deve ser somado.
+-->

@@ -1,0 +1,31 @@
+---
+title: "Integração entre Eixos da Matriz"
+subtitle: "A pessoa conecta os eixos · Afya São João del-Rei"
+description: "Encontro voltado à integração entre os diferentes eixos estruturantes da matriz curricular de Medicina."
+date: 2026-12-09
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-integracao-eixos-matriz-3.jpg
+image-alt: "Apresentação sobre integração entre eixos da matriz curricular"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 23
+horas: 1
+publico: Docentes
+campus: ~
+cursos: ["Medicina"]
+---
+
+Encontro com o corpo docente de Medicina para discutir a integração entre os eixos estruturantes da matriz curricular — como cada eixo (Comunidade/IESC, Habilidades e Atitudes Médicas, Sistemas Orgânicos Integrados, Método Científico em Medicina, Clínicas Integradas, PIEPE) se conecta a partir da pessoa que é o fio condutor da formação médica.
+
+## Evidências
+
+::: {layout-ncol=3}
+![**Abertura do encontro** Apresentação da matriz curricular e dos eixos estruturantes.](/fotos/sdd-dezembro-integracao-eixos-matriz-1.jpg)
+
+![**Discussão com os professores** Debate sobre a conexão entre os eixos da matriz.](/fotos/sdd-dezembro-integracao-eixos-matriz-2.jpg)
+
+![**"A pessoa conecta os eixos"** Fechamento da apresentação sobre integração curricular.](/fotos/sdd-dezembro-integracao-eixos-matriz-3.jpg)
+:::
+
+<!--
+  Faltam preencher: participantes e horas (lista de presença em conferência).
+-->

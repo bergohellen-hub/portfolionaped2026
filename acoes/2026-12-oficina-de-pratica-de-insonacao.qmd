@@ -1,0 +1,56 @@
+---
+title: "HAM e Prática de Insonação"
+subtitle: "Física em 90 segundos · Afya São João del-Rei"
+description: "Oficina do eixo HAM com prática de insonação (ultrassom), professores atuando como voluntários para a prática entre pares."
+date: 2026-12-14
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-oficina-insonacao-11.jpg
+image-alt: "Professores praticando ultrassom em colega voluntário durante a oficina"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 6
+horas: 1
+publico: Docentes
+campus: ~
+cursos: ["Medicina"]
+---
+
+Oficina do eixo HAM com prática de insonação (ultrassom): uma parte expositiva — incluindo o bloco "Física em 90 segundos", sobre a escala de cinza na imagem ecográfica — seguida de prática entre os próprios professores, com colegas se revezando como voluntários.
+
+## Evidências
+
+::: {layout-ncol=3}
+![**Abertura da oficina** Professores reunidos para o início da capacitação.](/fotos/sdd-dezembro-oficina-insonacao-1.jpg)
+
+![**Conteúdo teórico** Slide de apoio projetado antes da prática.](/fotos/sdd-dezembro-oficina-insonacao-2.jpg)
+
+![**Início da prática** "Agora, na prática" — transição para a parte prática da oficina.](/fotos/sdd-dezembro-oficina-insonacao-3.jpg)
+
+![**Prática com voluntário** Professor se prontifica como voluntário para a prática.](/fotos/sdd-dezembro-oficina-insonacao-4.jpg)
+
+![**Prática em grupo** Professores acompanhando de perto a aplicação da técnica.](/fotos/sdd-dezembro-oficina-insonacao-5.jpg)
+
+![**Revezamento entre colegas** Outro professor se prepara para a prática.](/fotos/sdd-dezembro-oficina-insonacao-6.jpg)
+
+![**Orientação da técnica** Professora orientando o posicionamento do transdutor.](/fotos/sdd-dezembro-oficina-insonacao-7.jpg)
+
+![**Prática individual** Professor realizando a insonação sob orientação.](/fotos/sdd-dezembro-oficina-insonacao-8.jpg)
+
+![**Discussão da imagem** Grupo analisando a imagem obtida durante a prática.](/fotos/sdd-dezembro-oficina-insonacao-9.jpg)
+
+![**"Física em 90 segundos"** Revisão teórica sobre a escala de cinza na imagem ecográfica.](/fotos/sdd-dezembro-oficina-insonacao-10.jpg)
+
+![**Prática contínua** Mais um momento de prática entre os professores.](/fotos/sdd-dezembro-oficina-insonacao-12.jpg)
+
+![**Encerramento da oficina** Últimos momentos da prática em grupo.](/fotos/sdd-dezembro-oficina-insonacao-13.jpg)
+:::
+
+<video controls preload="metadata" src="/fotos/sdd-dezembro-oficina-insonacao.mp4"></video>
+
+Vídeo · Oficina de prática de insonação
+
+<!--
+  participantes/horas vêm da ata "HAM e prática de insonação" (14/12/26).
+  Demais fotos (14 a 19) ficaram de fora do grid acima para não repetir
+  o mesmo tipo de registro — estão em /fotos/ e podem ser incluídas se
+  quiser ampliar a galeria.
+-->

@@ -1,0 +1,50 @@
+---
+title: "EIMS I — Prática de Laboratório"
+subtitle: "Eixo Integrado Multidimensional em Saúde · Afya São João del-Rei"
+description: "Capacitação prática do eixo EIMS I, com revisão de lâminas histológicas, atlas digital e microscopia."
+date: 2026-12-10
+categories: ["Dezembro", "Formação Docente"]
+image: /fotos/sdd-dezembro-alinhamento-soi-medicina-13.jpg
+image-alt: "Equipe docente reunida no laboratório de microscopia para a prática do eixo EIMS I"
+# alcance (opcional) — o Painel soma sozinho o que for preenchido
+participantes: 7
+horas: 4.5
+publico: Docentes
+campus: ~
+cursos: ["Medicina"]
+---
+
+Capacitação prática do eixo EIMS I (Eixo Integrado Multidimensional em Saúde), no laboratório de microscopia — revisão de lâminas histológicas, consulta ao atlas digital e discussão de casos, como a cascata de coagulação.
+
+## Evidências
+
+::: {layout-ncol=3}
+![**Abertura do encontro** Equipe reunida no laboratório, com a pauta da capacitação projetada.](/fotos/sdd-dezembro-alinhamento-soi-medicina-1.jpg)
+
+![**Revisão de conteúdo** Discussão sobre o material projetado na tela.](/fotos/sdd-dezembro-alinhamento-soi-medicina-10.jpg)
+
+![**Discussão em grupo** Professores acompanhando a cascata de coagulação no atlas digital.](/fotos/sdd-dezembro-alinhamento-soi-medicina-11.jpg)
+
+![**Consulta ao atlas digital** Revisão de conteúdo no painel interativo.](/fotos/sdd-dezembro-alinhamento-soi-medicina-12.jpg)
+
+![**No laboratório** Professores ao lado dos microscópios, revisando lâminas.](/fotos/sdd-dezembro-alinhamento-soi-medicina-2.jpg)
+
+![**Trabalho com lâminas** Manuseio de lâminas histológicas durante o encontro.](/fotos/sdd-dezembro-alinhamento-soi-medicina-4.jpg)
+
+![**Revisão de lâminas** Professores conferindo o material de apoio.](/fotos/sdd-dezembro-alinhamento-soi-medicina-5.jpg)
+
+![**Atlas digital** Consulta a imagens histológicas no painel.](/fotos/sdd-dezembro-alinhamento-soi-medicina-6.jpg)
+
+![**Equipe do EIMS I** Encontro no laboratório de microscopia.](/fotos/sdd-dezembro-alinhamento-soi-medicina-13.jpg)
+:::
+
+<video controls preload="metadata" src="/fotos/sdd-dezembro-alinhamento-soi-medicina.mp4"></video>
+
+Vídeo · Prática de laboratório do EIMS I
+
+<!--
+  participantes=7 e horas=4.5 vêm da ata "Semana de Desenvolvimento
+  Docente — EIMS I" (10/12/26, carga 4:30), que reúne numa só lista de
+  presença três práticas do dia: AGG, APG e laboratório. As fotos aqui
+  documentam especificamente o bloco de laboratório/microscopia.
+-->
