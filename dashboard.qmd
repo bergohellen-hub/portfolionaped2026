@@ -121,8 +121,6 @@ if (nrow(com_dados) > 0) {
   cat("::: {.numero-grid}\n")
   if (tot_pessoas > 0) cat(cartao(tot_pessoas, "pessoas alcançadas"))
   if (tot_horas > 0)   cat(cartao(paste0(tot_horas, "h"), "horas de formação"))
-  cat(cartao(sprintf("%d de %d", nrow(com_dados), n_acoes),
-             "ações com números informados"))
   cat("\n:::\n\n")
 
   por_mes_alc <- acoes |>
@@ -136,12 +134,6 @@ if (nrow(com_dados) > 0) {
   print(knitr::kable(por_mes_alc,
                      col.names = c("Mês", "Pessoas alcançadas", "Horas de formação")))
   cat("\n\n")
-
-  if (nrow(com_dados) < n_acoes) {
-    cat(sprintf(
-      "::: {.callout-note}\nEste recorte cobre %d das %d ações — as demais ainda não têm `participantes:` nem `horas:` preenchidos no cabeçalho. Cada ação preenchida entra na conta na publicação seguinte.\n:::\n\n",
-      nrow(com_dados), n_acoes))
-  }
 }
 ```
 
